@@ -1,10 +1,1 @@
-// ===== Settings for the teacher (edit this file) =====
-window.CONFIG={
-  // Paste the Web App URL of your Google Apps Script here (see README). Leave "" to work without teacher tracking.
-  SYNC_URL:"",
-  // Default class code shown to students (they can change it).
-  CLASS:"A1",
-  // "date" = one door per day (1-24 Dec). "all" = all doors open (for tests).
-  UNLOCK:"date",
-  YEAR:2026
-};
+window.CONFIG={SYNC_URL:"https://script.google.com/macros/s/AKfycbznaERI34DT4-kPE1TzrkvnlQE1ff8Hyc1u6RCrFb_cGX8lNhKdFIMV4I05LNdbmcer/exec",CLASS:"A1",UNLOCK:"date",YEAR:2026};
